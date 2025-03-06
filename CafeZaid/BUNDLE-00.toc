@@ -1,0 +1,3 @@
+([('CafeZaid',
+   '/Users/faiz/Documents/cafe zaid v1/dist/CafeZaid',
+   'EXECUTABLE')],)

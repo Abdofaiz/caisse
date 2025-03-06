@@ -1,0 +1,67 @@
+{
+    "LES FAMILLES": {
+        "BOISON CHUD": {
+            "articles": {
+                "CAFE NOIRE": {
+                    "prix": 11.0,
+                    "photo": "images/articles/article_cafe noire.jpg"
+                },
+                "CAFE CREME": {
+                    "prix": 14.0,
+                    "photo": "images/articles/article_cafe creme.jpeg"
+                },
+                "MILK CHECK": {
+                    "prix": 15.0,
+                    "photo": "images/articles/article_milk check.jpg"
+                }
+            },
+            "photo": "images/familles/famille_boison chud.png"
+        },
+        "JUS": {
+            "articles": {
+                "BANANE": {
+                    "prix": 20.0,
+                    "photo": "images/articles/article_banane.jpg"
+                },
+                "JUS PNACHI": {
+                    "prix": 30.0,
+                    "photo": "images/articles/article_jus pnachi.jpg"
+                },
+                "JUS FRAIS": {
+                    "prix": 25.0,
+                    "photo": "images/articles/article_jus frais.jpeg"
+                }
+            },
+            "photo": "images/familles/famille_jus.jpg"
+        },
+        "PETIT JENUES": {
+            "articles": {},
+            "photo": "images/familles/famille_petit jenues.jpeg"
+        },
+        "BOISSON": {
+            "articles": {
+                "SIDI ALI": {
+                    "prix": 3.0,
+                    "photo": "images/articles/article_sidi ali.jpeg"
+                },
+                "COCA": {
+                    "prix": 14.0,
+                    "photo": "images/articles/article_coca.jpg"
+                },
+                "SPRIT": {
+                    "prix": 14.0,
+                    "photo": "images/articles/article_sprit.jpg"
+                },
+                "OULMAS": {
+                    "prix": 14.0,
+                    "photo": "images/articles/article_oulmas.jpg"
+                }
+            },
+            "photo": "images/familles/famille_boisson.jpg"
+        },
+        "THU": {
+            "articles": {},
+            "photo": "images/familles/famille_thu.jpeg"
+        }
+    }
+}
